@@ -1,0 +1,6 @@
+{
+  "name": "FASHION & FABRIC LOHAWAT ERP",
+  "description": "Retail ERP for Fashion & Fabric showrooms in Lohawat: POS billing, barcodes, stock, purchase, transfers, accounts, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
